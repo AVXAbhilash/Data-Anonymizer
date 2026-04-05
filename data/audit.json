@@ -1,0 +1,14 @@
+{
+    "timestamp": "2026-04-05T22:10:51.662172",
+    "input_file": "data/users.csv",
+    "output_file": "data/sanitized_users.csv",
+    "records_processed": 3,
+    "target_columns": [
+        "Name",
+        "Email",
+        "Phone"
+    ],
+    "columns_successfully_masked": 3,
+    "processing_time_seconds": 0.0502,
+    "compliance_status": "GDPR_COMPLIANT"
+}

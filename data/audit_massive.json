@@ -1,0 +1,15 @@
+{
+    "timestamp": "2026-04-05T22:29:54.482017",
+    "input_file": "data/massive_dataset.csv",
+    "output_file": "data/sanitized_massive.csv",
+    "records_processed": 500000,
+    "target_columns": [
+        "Name",
+        "Email",
+        "Phone",
+        "UserID"
+    ],
+    "columns_successfully_masked": 4,
+    "processing_time_seconds": 5.2565,
+    "compliance_status": "GDPR_COMPLIANT"
+}
